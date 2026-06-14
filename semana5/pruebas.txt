@@ -1,0 +1,3 @@
+http://localhost:3000: Al momento de abrir está página me sale "Servidor activo"
+http://localhost:3000/saludo: Al abrir esta página me sale "Hola comunidad"
+http://localhost:3000/mensaje/juan: Al momento de abrir está página me sale "Hola Juan"

@@ -1,0 +1,8 @@
+{"estado":"Reporte recibido","mensaje":"Reporte de prueba enviado por la comunidad"}
+La ruta POST /reporte recibe información enviada por el cliente al servidor. Cuando se hace una solicitud a esta ruta, 
+el servidor toma el valor de mensaje que viene en el cuerpo de la petición (req.body.mensaje) 
+y responde con un objeto JSON indicando que el reporte fue recibido junto con el mensaje enviado.
+
+Esta ruta podría servir en una aplicación comunitaria para que los ciudadanos envíen reportes sobre problemas 
+de su comunidad, como daños en vías, fallas en el alumbrado público, acumulación de basura o situaciones de seguridad. 
+De esta manera, la aplicación puede recibir y almacenar la información enviada por los usuarios para su posterior revisión y gestión.
